@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Route &amp; Page Map</h1>
+<!--StartFragment--><html><head></head><body>
 <p>This doc inventories every planned page for the booking system, one section per page covering its route, purpose, the API endpoints it calls, and who's allowed to see it. Five pages for v1: landing, login, rooms, admin, profile.</p>
 <blockquote>
 <p>This is just a plan and it can change.</p>
