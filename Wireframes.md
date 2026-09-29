@@ -4,12 +4,12 @@ Low-fidelity layouts for the v1 booking system. Plan only, subject to change.
 
 | Route | Page | Auth |
 |---|---|---|
-| `/` | [[Landing] | public |
-| `/login` | [[Login] | public |
-| `/rooms` | [[Rooms] | logged-in user |
-| `/rooms/[slug]` | [[Room view] | logged-in user |
-| `/admin` | [[Admin] | admin only |
-| `/profile` | [[Profile] | logged-in user (self only) |
+| `/` | [Landing](https://github.com/FunkWeb/funkyseats4/wiki/Wireframes#landing---) | public |
+| `/login` | [Login](https://github.com/FunkWeb/funkyseats4/wiki/Wireframes#login---login) | public |
+| `/rooms` | [Rooms](https://github.com/FunkWeb/funkyseats4/wiki/Wireframes#rooms---rooms) | logged-in user |
+| `/rooms/[slug]` | [Room view](https://github.com/FunkWeb/funkyseats4/wiki/Wireframes#room-view---roomsslug) | logged-in user |
+| `/admin` | [Admin](https://github.com/FunkWeb/funkyseats4/wiki/Wireframes#admin---admin) | admin only |
+| `/profile` | [Profile](https://github.com/FunkWeb/funkyseats4/wiki/Wireframes#profile---profile) | logged-in user (self only) |
 
 ## Landing - `/`
 
