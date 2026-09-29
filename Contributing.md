@@ -57,8 +57,9 @@ Rules:
 - Explain the why in the body when the summary is not enough.
 ## Pull requests
  
+Format: `<Type>/<short spaced summary>`
+
 - Target branch: `dev`. Never open a feature PR against `main`.
-- Title follows the commit format, since it becomes the squash commit message.
 - Keep PRs small enough to review in one sitting.
 - Link the issue from the branch name in the description: `Closes #12`.
 - Open as a draft while work is in progress.
@@ -83,7 +84,7 @@ Steps a reviewer can follow.
  
 `dev` is merged into `main` when a release is ready. Because the merge is a squash, `dev` and `main` end up with different histories, so `dev` must be recreated afterwards.
  
-1. Open a PR from `dev` to `main` titled `release: <version or sprint>`.
+1. Open a PR from `dev` to `main` titled `Release/<version or sprint>`.
 2. Get approval, wait for green checks, then squash and merge.
 3. Delete `dev`.
 4. Create a new `dev` from `main`:
