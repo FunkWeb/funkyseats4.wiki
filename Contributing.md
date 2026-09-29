@@ -83,7 +83,7 @@ Steps a reviewer can follow.
  
 `dev` is merged into `main` when a release is ready. Because the merge is a squash, `dev` and `main` end up with different histories, so `dev` must be recreated afterwards.
  
-1. Open a PR from `dev` to `main` titled `release: <version or date>`.
+1. Open a PR from `dev` to `main` titled `release: <version or sprint>`.
 2. Get approval, wait for green checks, then squash and merge.
 3. Delete `dev`.
 4. Create a new `dev` from `main`:
