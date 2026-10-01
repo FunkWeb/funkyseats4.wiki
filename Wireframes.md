@@ -26,9 +26,9 @@ flowchart LR
 
 ## Login - `/login`
 
-<img width="460" height="242" alt="image" src="https://github.com/user-attachments/assets/61c23599-e6af-46cf-b921-00e2b77c4179" />
+<img width="516" height="361" alt="image" src="https://github.com/user-attachments/assets/491dc0d1-383a-4f32-8459-75c06d8f4ee6" />
 
-_This is a placeholder image_
+_This is an example wireframe._
 
 Already logged in: redirect to `/rooms`.
 
@@ -50,19 +50,25 @@ Slot states: `free`, `taken`, `yours`. The button on a card is `Book` or `Cancel
 
 ## Admin - `/admin`
 
-Three tabs, one panel visible at a time.
+Three tabs, one panel visible at a time. (Vertical tabs)
 
 ### Bookings tab
 
 <img width="1197" height="672" alt="image" src="https://github.com/user-attachments/assets/b3344e30-0448-4a17-aa37-c937e518b483" />
 
-_This is a placeholder image_
+_currently working on this one ^ -D_
 
 ### Rooms tab
 
-<img width="1197" height="671" alt="image" src="https://github.com/user-attachments/assets/647805fe-5813-4f2e-babd-9dc601db2281" />
+<img width="599" height="422" alt="image" src="https://github.com/user-attachments/assets/a4154a89-509e-42c3-a1df-baf16a69b834" />
 
 _This is a placeholder image_
+
+### Seats tab
+
+<img width="1194" height="838" alt="image" src="https://github.com/user-attachments/assets/32e05138-24bb-43ef-ba66-46a2ff6472a3" />
+
+_Admin can edit seats_
 
 ### Users tab
 
@@ -74,6 +80,6 @@ Non-admins hitting this route are redirected away.
 
 ## Profile - `/profile`
 
-<img width="1197" height="666" alt="image" src="https://github.com/user-attachments/assets/dbab7c18-1420-42ec-ba29-9c52506a5f24" />
+<img width="671" height="476" alt="image" src="https://github.com/user-attachments/assets/2748fe69-a80f-4900-9e58-ca65563e32fc" />
 
 _This is a placeholder image_
