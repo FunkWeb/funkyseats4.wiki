@@ -54,9 +54,9 @@ Three tabs, one panel visible at a time. (Vertical tabs)
 
 ### Bookings tab
 
-<img width="1197" height="672" alt="image" src="https://github.com/user-attachments/assets/b3344e30-0448-4a17-aa37-c937e518b483" />
+<img width="633" height="446" alt="image" src="https://github.com/user-attachments/assets/d5863b38-d69e-4144-8130-8bfe6fa303ea" />
 
-_currently working on this one ^ -D_
+_This is a placeholder_
 
 ### Rooms tab
 
