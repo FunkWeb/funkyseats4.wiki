@@ -32,13 +32,13 @@ Already logged in: redirect to `/rooms`.
 
 ## Rooms - `/rooms`
 
-<img width="628" height="441" alt="Screenshot 2026-10-05 110525" src="https://github.com/user-attachments/assets/41f3aa6b-45a7-4340-9a9b-cd2d2fa9f570" />
+<img width="581" height="436" alt="Screenshot 2026-10-05 111426" src="https://github.com/user-attachments/assets/956e47a8-b237-4a71-b141-4634ca802f2e" />
 
-No active booking: the banner is replaced by `You have no active booking`.
 
 ## Room view - `/rooms/[slug]`
 
-<img width="581" height="436" alt="Screenshot 2026-10-05 111426" src="https://github.com/user-attachments/assets/956e47a8-b237-4a71-b141-4634ca802f2e" />
+<img width="628" height="441" alt="Screenshot 2026-10-05 110525" src="https://github.com/user-attachments/assets/41f3aa6b-45a7-4340-9a9b-cd2d2fa9f570" />
+
 
 Slot states: `free`, `taken`, `yours`. The button on a card is `Book` or `Cancel` depending on whether the current user's booking sits on that seat.
 
