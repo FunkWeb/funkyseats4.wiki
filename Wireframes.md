@@ -66,7 +66,7 @@ _This is a placeholder image_
 
 ### Seats tab
 
-<img width="1194" height="838" alt="image" src="https://github.com/user-attachments/assets/32e05138-24bb-43ef-ba66-46a2ff6472a3" />
+<img width="574" height="395" alt="image" src="https://github.com/user-attachments/assets/32e05138-24bb-43ef-ba66-46a2ff6472a3" />
 <img width="574" height="395" alt="image" src="https://github.com/user-attachments/assets/ef0e61c8-c0c4-4026-ae3b-eb32945b1fd4" />
 
 _Admin can edit seats_
