@@ -28,23 +28,17 @@ flowchart LR
 
 <img width="516" height="361" alt="image" src="https://github.com/user-attachments/assets/491dc0d1-383a-4f32-8459-75c06d8f4ee6" />
 
-_This is an example wireframe._
-
 Already logged in: redirect to `/rooms`.
 
 ## Rooms - `/rooms`
 
-<img width="1205" height="675" alt="image" src="https://github.com/user-attachments/assets/f1d78754-80c9-4267-94df-9a6cad137595" />
-
-_This is a placeholder image_
+<img width="628" height="441" alt="Screenshot 2026-10-05 110525" src="https://github.com/user-attachments/assets/41f3aa6b-45a7-4340-9a9b-cd2d2fa9f570" />
 
 No active booking: the banner is replaced by `You have no active booking`.
 
 ## Room view - `/rooms/[slug]`
 
-<img width="1196" height="670" alt="image" src="https://github.com/user-attachments/assets/319a1a85-244f-4f35-9974-2dbd39eaa86d" />
-
-_This is a placeholder image_
+<img width="581" height="436" alt="Screenshot 2026-10-05 111426" src="https://github.com/user-attachments/assets/956e47a8-b237-4a71-b141-4634ca802f2e" />
 
 Slot states: `free`, `taken`, `yours`. The button on a card is `Book` or `Cancel` depending on whether the current user's booking sits on that seat.
 
@@ -56,13 +50,9 @@ Three tabs, one panel visible at a time. (Vertical tabs)
 
 <img width="633" height="446" alt="image" src="https://github.com/user-attachments/assets/d5863b38-d69e-4144-8130-8bfe6fa303ea" />
 
-_This is a placeholder_
-
 ### Rooms tab
 
 <img width="599" height="422" alt="image" src="https://github.com/user-attachments/assets/a4154a89-509e-42c3-a1df-baf16a69b834" />
-
-_This is a placeholder image_
 
 ### Seats tab
 
@@ -73,11 +63,9 @@ _Admin can edit seats_
 
 ### Users tab
 
-<img width="452" height="431" alt="image" src="https://github.com/user-attachments/assets/3a87bb65-ae3c-4efa-b584-8e64b5c9483b" />
+<img width="830" height="288" alt="image" src="https://github.com/user-attachments/assets/a42014db-9065-42ea-9129-cb8969923e4c" />
 
-_PROTOTYPE (NOT FINISHED!) This is a placeholder image_
-
-Non-admins hitting this route are redirected away.
+(Non-admins hitting this route are redirected away.)
 
 ## Profile - `/profile`
 
